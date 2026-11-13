@@ -1,0 +1,6 @@
+# cwltool aquaphyto-detect.cwl params-rt1_2024_panthyr.yml
+detection: phaeocystis
+sensor: panthyr
+spectra_input:
+  class: Directory
+  path: input/rt1_2024_panthyr

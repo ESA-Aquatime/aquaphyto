@@ -1,0 +1,18 @@
+{
+  "type": "Catalog",
+  "id": "aquaphyto-chime-dalaro",
+  "stac_version": "1.1.0",
+  "description": "chime water reflectance spectra, site Dalar\u00f6",
+  "links": [
+    {
+      "rel": "root",
+      "href": "./catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./DALARO_chime_1/DALARO_chime_1.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

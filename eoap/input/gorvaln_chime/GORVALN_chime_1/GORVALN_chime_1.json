@@ -1,0 +1,51 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [],
+  "id": "GORVALN_chime_1",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      17.77,
+      59.42
+    ]
+  },
+  "bbox": [
+    17.77,
+    59.42,
+    17.77,
+    59.42
+  ],
+  "properties": {
+    "site": "GORVALN",
+    "site_name": "M\u00e4laren-G\u00f6rv\u00e4ln",
+    "sensor": "chime",
+    "file": "AQUATIME_D2.1.0_RD-malaren_daily_combined_fluo-chime-simulated-RrsNoGlint_v0.4.csv",
+    "n_spectra": 1309,
+    "start_datetime": "2015-04-08T12:00:00Z",
+    "end_datetime": "2024-09-12T12:00:00Z",
+    "datetime": null
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "spectra": {
+      "href": "../data/AQUATIME_D2.1.0_RD-malaren_daily_combined_fluo-chime-simulated-RrsNoGlint_v0.4.csv",
+      "type": "text/csv",
+      "title": "chime spectra",
+      "roles": [
+        "data"
+      ]
+    }
+  }
+}

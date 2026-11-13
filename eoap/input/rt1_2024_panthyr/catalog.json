@@ -1,0 +1,623 @@
+{
+  "type": "Catalog",
+  "id": "aquaphyto-panthyr-rt1",
+  "stac_version": "1.1.0",
+  "description": "panthyr water reflectance spectra, site RT1 (Belgian coast)",
+  "links": [
+    {
+      "rel": "root",
+      "href": "./catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240325T120357_270/RT1_20240325T120357_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240325T134150_225/RT1_20240325T134150_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240327T120850_270/RT1_20240327T120850_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240329T094220_270/RT1_20240329T094220_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240331T102200_270/RT1_20240331T102200_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240331T104159_270/RT1_20240331T104159_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240401T090159_270/RT1_20240401T090159_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240401T092159_270/RT1_20240401T092159_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240401T140351_225/RT1_20240401T140351_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240401T140526_270/RT1_20240401T140526_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240402T124244_225/RT1_20240402T124244_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240402T130205_225/RT1_20240402T130205_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240402T142531_270/RT1_20240402T142531_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240402T144703_225/RT1_20240402T144703_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240403T122154_225/RT1_20240403T122154_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240404T132151_225/RT1_20240404T132151_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240404T140213_225/RT1_20240404T140213_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240405T130155_225/RT1_20240405T130155_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240407T090200_270/RT1_20240407T090200_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240407T112413_270/RT1_20240407T112413_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240407T114152_225/RT1_20240407T114152_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240407T120402_225/RT1_20240407T120402_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240407T124215_225/RT1_20240407T124215_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240407T130245_225/RT1_20240407T130245_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240407T130420_270/RT1_20240407T130420_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240407T144721_270/RT1_20240407T144721_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240408T120328_270/RT1_20240408T120328_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240408T142213_225/RT1_20240408T142213_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240408T144334_270/RT1_20240408T144334_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240410T100156_270/RT1_20240410T100156_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240410T110202_270/RT1_20240410T110202_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240410T112156_225/RT1_20240410T112156_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240410T112330_270/RT1_20240410T112330_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240410T114154_225/RT1_20240410T114154_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240410T134417_270/RT1_20240410T134417_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240412T090220_270/RT1_20240412T090220_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240412T092745_270/RT1_20240412T092745_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240412T094224_270/RT1_20240412T094224_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240412T102221_270/RT1_20240412T102221_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240412T104321_270/RT1_20240412T104321_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240412T110159_270/RT1_20240412T110159_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240412T124237_225/RT1_20240412T124237_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240412T124433_270/RT1_20240412T124433_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240413T112217_225/RT1_20240413T112217_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240413T112433_270/RT1_20240413T112433_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240413T114152_225/RT1_20240413T114152_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240413T120221_225/RT1_20240413T120221_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240413T120439_270/RT1_20240413T120439_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240413T122242_225/RT1_20240413T122242_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240413T124212_225/RT1_20240413T124212_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240413T124347_270/RT1_20240413T124347_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240413T130215_225/RT1_20240413T130215_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240414T122231_225/RT1_20240414T122231_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240414T122410_270/RT1_20240414T122410_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240417T134427_270/RT1_20240417T134427_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240418T090158_270/RT1_20240418T090158_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240418T092159_270/RT1_20240418T092159_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240418T094158_270/RT1_20240418T094158_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240418T110258_270/RT1_20240418T110258_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240418T124152_225/RT1_20240418T124152_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240418T130241_225/RT1_20240418T130241_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240418T132214_225/RT1_20240418T132214_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240418T132348_270/RT1_20240418T132348_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240418T134233_225/RT1_20240418T134233_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240418T134449_270/RT1_20240418T134449_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240418T140244_225/RT1_20240418T140244_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240418T142148_225/RT1_20240418T142148_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240418T144153_225/RT1_20240418T144153_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240421T094158_270/RT1_20240421T094158_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240421T134152_225/RT1_20240421T134152_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240421T140516_225/RT1_20240421T140516_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240421T140743_270/RT1_20240421T140743_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240421T144150_225/RT1_20240421T144150_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240422T094158_270/RT1_20240422T094158_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240422T132650_225/RT1_20240422T132650_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240422T132846_270/RT1_20240422T132846_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240422T140152_225/RT1_20240422T140152_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240422T144249_225/RT1_20240422T144249_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240423T102203_270/RT1_20240423T102203_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240423T104202_270/RT1_20240423T104202_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240423T112156_225/RT1_20240423T112156_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240423T112328_270/RT1_20240423T112328_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240423T132214_225/RT1_20240423T132214_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240423T132349_270/RT1_20240423T132349_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240423T134153_225/RT1_20240423T134153_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240423T134349_270/RT1_20240423T134349_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240423T140151_225/RT1_20240423T140151_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240424T124844_270/RT1_20240424T124844_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240425T092201_270/RT1_20240425T092201_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240425T094157_270/RT1_20240425T094157_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240425T102158_270/RT1_20240425T102158_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240429T092201_270/RT1_20240429T092201_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240429T094156_270/RT1_20240429T094156_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240429T100157_270/RT1_20240429T100157_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240429T104210_270/RT1_20240429T104210_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240429T110222_270/RT1_20240429T110222_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240429T120219_225/RT1_20240429T120219_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240429T122349_270/RT1_20240429T122349_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240429T140330_270/RT1_20240429T140330_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240430T122214_225/RT1_20240430T122214_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240501T100158_270/RT1_20240501T100158_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240501T102156_270/RT1_20240501T102156_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240501T110156_270/RT1_20240501T110156_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240501T112216_225/RT1_20240501T112216_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240501T112412_270/RT1_20240501T112412_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240501T114151_225/RT1_20240501T114151_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240501T114326_270/RT1_20240501T114326_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240501T120215_225/RT1_20240501T120215_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240501T120634_225/RT1_20240501T120634_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240501T120809_270/RT1_20240501T120809_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240501T122211_225/RT1_20240501T122211_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240501T122347_270/RT1_20240501T122347_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240501T124154_225/RT1_20240501T124154_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240501T124328_270/RT1_20240501T124328_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240501T130212_225/RT1_20240501T130212_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240501T130347_270/RT1_20240501T130347_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240501T132154_225/RT1_20240501T132154_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240501T132330_270/RT1_20240501T132330_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240501T134158_225/RT1_20240501T134158_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240501T134348_270/RT1_20240501T134348_270.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240501T142211_225/RT1_20240501T142211_225.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./RT1_20240501T144228_225/RT1_20240501T144228_225.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

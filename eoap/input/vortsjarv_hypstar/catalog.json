@@ -1,0 +1,18 @@
+{
+  "type": "Catalog",
+  "id": "aquaphyto-hypstar-vortsjarv",
+  "stac_version": "1.1.0",
+  "description": "hypstar water reflectance spectra, site L. V\u00f5rtsj\u00e4rv",
+  "links": [
+    {
+      "rel": "root",
+      "href": "./catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./VORTSJARV_hypstar_1/VORTSJARV_hypstar_1.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

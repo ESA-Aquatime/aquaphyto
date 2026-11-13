@@ -1,0 +1,48 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [],
+  "id": "RT1_20240418T132214_225",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      2.9193,
+      51.2464
+    ]
+  },
+  "bbox": [
+    2.9193,
+    51.2464,
+    2.9193,
+    51.2464
+  ],
+  "properties": {
+    "site": "RT1",
+    "site_name": "RT1 (Belgian coast)",
+    "sensor": "panthyr",
+    "azimuth": 225,
+    "datetime": "2024-04-18T13:22:14Z"
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "spectra": {
+      "href": "../data/PANTHYR_W_O1BE_L2A_REF_20240418T132214_225_20240924T003426_v20240912_QA_data.csv",
+      "type": "text/csv",
+      "title": "panthyr spectra",
+      "roles": [
+        "data"
+      ]
+    }
+  }
+}

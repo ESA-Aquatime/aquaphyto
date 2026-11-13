@@ -1,0 +1,6 @@
+# cwltool aquaphyto-detect.cwl params-vortsjarv_hypstar.yml
+detection: cyano
+sensor: hypstar
+spectra_input:
+  class: Directory
+  path: input/vortsjarv_hypstar

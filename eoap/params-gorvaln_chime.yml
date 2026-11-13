@@ -1,0 +1,6 @@
+# cwltool aquaphyto-detect.cwl params-gorvaln_chime.yml
+detection: cyano
+sensor: chime
+spectra_input:
+  class: Directory
+  path: input/gorvaln_chime

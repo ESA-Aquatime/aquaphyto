@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aquaphyto_eoap"
+version = "0.1.0"
+description = "Helpers for the AQUAPHYTO-DETECT EOAP (uses phytospec unchanged)"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pandas", "openpyxl"]   # + phytospec (installed separately)
+
+[tool.setuptools]
+packages = ["aquaphyto_eoap"]
+
+[tool.setuptools.package-data]
+aquaphyto_eoap = ["data/*.csv"]

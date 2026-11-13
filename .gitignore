@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+.venv/
+# build artefacts of the EOAP
+eoap/*.whl
+eoap/output/
+# 134 MB WISP workbook: above the GitHub 100 MB limit (needs Git LFS)
+eoap/input/sodra_wisp/
