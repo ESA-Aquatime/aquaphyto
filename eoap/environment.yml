@@ -9,6 +9,8 @@ dependencies:
   - matplotlib            # listed in the phytospec dependencies
   - pystac
   - openpyxl              # WISPcloud .xlsx
+  - xarray
+  - pandas
   - pip
   - pip:
       - ./phytospec-0.1.0-py3-none-any.whl   # phytospec, unchanged (pip wheel .. --no-deps -w .)
